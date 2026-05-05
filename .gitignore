@@ -5,3 +5,6 @@ out
 *.log
 *.tsbuildinfo
 .env*.local
+
+# Reference prototype (untracked, kept locally for context)
+fauxdedesign/
